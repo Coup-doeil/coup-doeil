@@ -1,19 +1,25 @@
-# CoupD’œil — première maquette
+# CoupD’œil — application fictive interactive
 
-Prototype front-end de l’application de vigilance de quartier.
+Prototype front-end d'une application de vigilance de quartier. Tout est fictif : les habitants, les signalements et la zone de démonstration.
 
-## Lancer le site
-Ouvre simplement `index.html` dans un navigateur. La carte utilise Leaflet et OpenStreetMap : une connexion internet est nécessaire pour afficher le fond de carte.
+## Tester l'application
+Ouvre `index.html` dans un navigateur récent, ou publie cette branche avec GitHub Pages. Une connexion internet est nécessaire pour charger Leaflet et les cartes OpenStreetMap.
 
-## Ce qui fonctionne
-- Navigation entre Carte, Signalements, Alertes locales et Mon compte
-- Carte interactive avec quelques signalements fictifs autour de Montreuil
-- Fil d’actualité et filtres par catégorie
-- Formulaire pour ajouter un signalement de démonstration
-- Mise en page adaptée au mobile et à l’ordinateur
+## Fonctionnalités disponibles
+- Navigation entre Accueil, Carte, Signalements, Notifications et Profil
+- Carte interactive avec marqueurs fictifs autour de Montreuil
+- Création de signalements et affichage dans le fil
+- Filtres et recherche dans les signalements
+- Confirmation ou retrait d'une confirmation
+- Favoris pour enregistrer un signalement
+- Détail de chaque signalement
+- Notifications de démonstration
+- Modification du profil et préférences
+- Sauvegarde locale dans le navigateur via localStorage
+- Interface adaptée aux mobiles et aux ordinateurs
 
-## Limites importantes
-Les signalements sont conservés uniquement en mémoire pendant l’ouverture de la page. Ils ne sont pas envoyés à un serveur, aux autorités ou aux autres utilisateurs. Il n’y a pas encore de vraie authentification, de notifications, d’envoi de photo ni de géolocalisation. Ne saisis pas de données personnelles réelles.
+## Limites
+C'est une maquette front-end : les données restent sur le navigateur utilisé et ne sont pas partagées entre plusieurs personnes ou appareils. Il n'y a pas de serveur, de vraie authentification, de notifications push, de modération ni de transmission aux services publics. Les photos et la géolocalisation réelle ne sont pas activées. Ne publie pas d'informations personnelles. En cas d'urgence, contacte les services compétents.
 
-## Prochaines étapes
-Connecter une base de données et une authentification, ajouter la gestion sécurisée des photos et des signalements, puis définir les règles de modération et de confidentialité avant toute mise en ligne publique.
+## Stack
+HTML, CSS, JavaScript, Leaflet et OpenStreetMap.
