@@ -1,0 +1,14 @@
+node_modules/
+www/
+.DS_Store
+*.log
+
+# Android build output
+android/.gradle/
+android/**/build/
+android/local.properties
+
+# iOS build output
+ios/App/Pods/
+ios/App/build/
+ios/DerivedData/
